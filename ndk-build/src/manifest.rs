@@ -81,6 +81,8 @@ pub struct Application {
     pub extract_native_libs: Option<bool>,
     #[serde(rename(serialize = "android:usesCleartextTraffic"))]
     pub uses_cleartext_traffic: Option<bool>,
+    #[serde(rename(serialize = "android:hasFragileUserData"))]
+    pub has_fragile_user_data: Option<bool>,
 
     #[serde(rename(serialize = "meta-data"))]
     #[serde(default)]
